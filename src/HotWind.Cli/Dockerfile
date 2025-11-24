@@ -14,7 +14,7 @@ RUN dotnet publish "HotWind.Cli.csproj" -c Release -o /app/publish \
     /p:UseAppHost=false
 
 # Runtime stage
-FROM mcr.microsoft.com/dotnet/runtime:9.0-alpine AS final
+FROM mcr.microsoft.com/dotnet/runtime:10.0-alpine AS final
 
 # Create non-root user
 RUN addgroup -g 1000 hotwind && \
